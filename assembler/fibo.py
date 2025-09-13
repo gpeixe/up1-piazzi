@@ -8,7 +8,7 @@ print a, b, c
 for i in range(12):
     c = a + b
     a = b 
-    b = c 
+    b = a 
     print a, b, c
 
 print "a b c (<- ribo)"
